@@ -9,6 +9,13 @@
 * the requirements module grants the agent role `cloudwatch:GetMetricStatistics` so metrics show
 * the install module subscribes the agent channel to `telemetry` notifications
 
+## [0.5.2](https://github.com/nullplatform/services-sqlserver-rds/compare/v0.5.1...v0.5.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#43](https://github.com/nullplatform/services-sqlserver-rds/issues/43)) ([1ff9906](https://github.com/nullplatform/services-sqlserver-rds/commit/1ff9906bd6f7fd591808310e4415e419602bde0d))
+
 ## [0.5.1](https://github.com/nullplatform/services-sqlserver-rds/compare/v0.5.0...v0.5.1) (2026-11-23)
 
 
