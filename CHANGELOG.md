@@ -9,6 +9,13 @@
 * the requirements module grants the agent role `cloudwatch:GetMetricStatistics` so metrics show
 * the install module subscribes the agent channel to `telemetry` notifications
 
+## [0.5.3](https://github.com/nullplatform/services-sqlserver-rds/compare/v0.5.2...v0.5.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#44](https://github.com/nullplatform/services-sqlserver-rds/issues/44)) ([336ed83](https://github.com/nullplatform/services-sqlserver-rds/commit/336ed831ce275839e7dff7df9b5d4cb7dfeea0ef))
+
 ## [0.5.2](https://github.com/nullplatform/services-sqlserver-rds/compare/v0.5.1...v0.5.2) (2026-12-09)
 
 
